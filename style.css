@@ -1,0 +1,180 @@
+/* --- ОБЩИЕ СТИЛИ (для всех страниц) --- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* --- СТИЛИ ГЛАВНОЙ СТРАНИЦЫ (АНКЕТА) --- */
+/* Используем селектор body без класса, так как это база */
+body:not(.timetable-page) {
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    padding: 20px;
+}
+
+.main-header h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.main-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.photo-cell {
+    flex: 1 1 300px;
+    text-align: center;
+    padding: 20px;
+    background: #fafafa;
+    border-radius: 15px;
+}
+
+.photo-wrapper img {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.name-link {
+    display: block;
+    margin-top: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #cc00ff;
+    text-decoration: none;
+}
+
+.info-cell {
+    flex: 2 1 300px;
+    padding: 20px;
+}
+
+.info-block {
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #888;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-data {
+    font-size: 18px;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.info-data:hover {
+    color: #ff69b4;
+}
+
+/* Кнопка на главной */
+.link-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff00dd;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 14px;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+.custom-list {
+    margin: 5px 0 0 0;
+    padding-left: 20px;
+    color: #444;
+}
+
+/* --- СТИЛИ СТРАНИЦЫ РАСПИСАНИЯ (TIMETABLE) --- */
+/* Все стили начинаются с .timetable-page, чтобы не трогать анкету */
+.timetable-page {
+    background-color: #f4f7f9;
+    display: block; /* Отменяем flex центрирование */
+}
+
+.timetable-page .fixed-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #34495e;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.timetable-page .table-wrapper {
+    overflow-x: auto;
+    margin: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.timetable-page table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+    background: white;
+}
+
+.timetable-page th, .timetable-page td {
+    border: 1px solid #e0e6ed;
+    padding: 12px;
+    text-align: center;
+}
+
+.timetable-page th {
+    background-color: #2980b9;
+    color: white;
+}
+
+/* Специальные классы для ячеек */
+.timetable-page .time { background-color: #f9fafb; font-weight: bold; width: 120px; }
+.timetable-page .study { background-color: #e3f2fd; color: #1976d2; }
+.timetable-page .work { background-color: #fff3e0; color: #e65100; }
+.timetable-page .sport { background-color: #e8f5e9; color: #2e7d32; }
+.timetable-page .weekend { background-color: #f3e5f5; color: #7b1fa2; font-weight: bold; }
+
+/* --- АДАПТАЦИЯ (MEDIA QUERIES) --- */
+@media (max-width: 600px) {
+    /* Только для анкеты */
+    body:not(.timetable-page) .main-row {
+        flex-direction: column;
+    }
+    
+    body:not(.timetable-page) .photo-cell {
+        margin-bottom: 20px;
+    }
+
+    .main-header h1 {
+        font-size: 18px;
+    }
+}

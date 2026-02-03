@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое расписание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="timetable-page"> <header class="fixed-header">
+        <h1>Моё расписание</h1>
+    </header>
+
+    <main class="timetable-main">
+        <div class="table-container">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Пн</th>
+                            <th>Вт</th>
+                            <th>Ср</th>
+                            <th>Чт</th>
+                            <th>Пт</th>
+                            <th>Сб</th>
+                            <th>Вс</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time">09:00 - 11:00</td>
+                            <td class="study">Университет</td>
+                            <td class="work">Impulse</td>
+                            <td class="study">Университет</td>
+                            <td class="study">Университет</td>
+                            <td class="study">Университет</td>
+                            <td rowspan="4" class="weekend">ВЫХОДНОЙ</td>
+                            <td class="work">Impulse</td>
+                        </tr>
+                        <tr>
+                            <td class="time">12:00 - 14:00</td>
+                            <td class="study">Университет</td>
+                            <td class="study">Университет</td>
+                            <td class="study">Университет</td>
+                            <td class="study">Университет</td>
+                            <td class="study">Университет</td>
+                            <td rowspan="3" class="weekend">ВЫХОДНОЙ</td>
+                        </tr>
+                        <tr>
+                            <td class="time">16:00 - 18:00</td>
+                            <td>Английский</td>
+                            <td class="work">Impulse</td>
+                            <td>Английский</td>
+                            <td class="work">Impulse</td>
+                            <td class="work">Impulse</td>
+                        </tr>
+                        <tr>
+                            <td class="time">19:00 - 20:30</td>
+                            <td>Отдых</td>
+                            <td colspan="4" class="sport">Бассейн</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="nav-footer">
+            <a href="index.html" class="link-button">⬅ Вернуться к профилю</a>
+        </div>
+    </main>
+
+</body>
+</html>
